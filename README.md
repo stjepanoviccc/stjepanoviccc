@@ -9,7 +9,6 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 - I build web apps with **React/Next.js** and mobile apps with **React Native**
 - I build AI into real products and use **Claude Code** in daily development
 - I bring a marketing background: **SEO / AI SEO**, Meta Ads and Google Ads
-- My hobby project, run with my wife: [Infinite Gifts Shop](https://infinitegiftsshop.ba), a web shop with an AI bouquet builder
 
 ## Technologies I Use:
 
