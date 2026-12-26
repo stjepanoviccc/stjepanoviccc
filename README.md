@@ -3,17 +3,17 @@
 ## About Me
 Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with a strong backend focus, primarily **NestJS** and **Spring Boot**.
 
-- 💼 Working professionally since 2024, freelancing since 2023
-- 🏥 Experienced in the **healthcare** and **e-commerce** industries
-- 🧩 I take projects from the first client conversation to production
-- 📱 I build web apps with **React/Next.js** and mobile apps with **React Native**
-- 🤖 I build AI into real products and use **Claude Code** in daily development
-- 📈 I bring a marketing background: **SEO / AI SEO**, Meta Ads and Google Ads
-- 💐 My hobby project, run with my wife: [Infinite Gifts Shop](https://infinitegiftsshop.ba), a web shop with an AI bouquet builder
+- Working professionally since 2024, freelancing since 2023
+- Experienced in the **healthcare** and **e-commerce** industries
+- I take projects from the first client conversation to production
+- I build web apps with **React/Next.js** and mobile apps with **React Native**
+- I build AI into real products and use **Claude Code** in daily development
+- I bring a marketing background: **SEO / AI SEO**, Meta Ads and Google Ads
+- My hobby project, run with my wife: [Infinite Gifts Shop](https://infinitegiftsshop.ba), a web shop with an AI bouquet builder
 
 ## Technologies I Use:
 
-### 🚀 **Frontend**
+### **Frontend**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
@@ -28,7 +28,7 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 
 ---
 
-### 🧠 **Backend**
+### **Backend**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
@@ -39,7 +39,7 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 
 ---
 
-### 🗃️ **Database & ORM**
+### **Database & ORM**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
@@ -57,7 +57,7 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 
 ---
 
-### 🛠️ **DevOps / Infrastructure**
+### **DevOps / Infrastructure**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-000000?logo=prometheus&logoColor=white)
@@ -73,7 +73,7 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 
 ---
 
-### 🤖 **AI Development**
+### **AI Development**
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)
 ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-6E56CF)
 ![Agent Rules & Skills](https://img.shields.io/badge/Agent%20Rules%20%26%20Skills-6E56CF)
@@ -83,7 +83,7 @@ Hey, I'm Andrej, a full-stack software engineer from Bosnia and Herzegovina with
 
 ---
 
-### 📈 **Marketing**
+### **Marketing**
 ![SEO / AI SEO](https://img.shields.io/badge/SEO%20%2F%20AI%20SEO-2E7D32)
 ![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0467DF?logo=meta&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?logo=googleads&logoColor=white)
